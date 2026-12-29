@@ -1,0 +1,75 @@
+{
+  "galleryVersion": 1,
+  "entries": [
+    {
+      "kind": "type",
+      "id": "1f8464d1-a433-4407-9a0b-5ca40247ba7c",
+      "version": 1,
+      "name": "Digimon cards",
+      "author": "Kabinett",
+      "owner": "Stiven-Gjekaj",
+      "path": "types/digimon.json",
+      "sha256": "5eb19a51128809232c490ad2137fc0da50d865a8b83953220e72667183f7bac0",
+      "bytes": 2862,
+      "about": "Cards of the Digimon Card Game. An alternate art has the number of the normal card, so the art is a part of the item. This is not an official product.",
+      "icon": "cards",
+      "count": 13
+    },
+    {
+      "kind": "type",
+      "id": "b543bd79-e254-44c4-8a83-d694480e3feb",
+      "version": 1,
+      "name": "Dragon Ball cards",
+      "author": "Kabinett",
+      "owner": "Stiven-Gjekaj",
+      "path": "types/dragon-ball.json",
+      "sha256": "9e4d0e491af03c66d1f3a79f7ea21643e881c07b4f6e406a0086449cc417e13d",
+      "bytes": 2610,
+      "about": "Cards of the Dragon Ball card games. The game, the art, and the language are parts of the item. This is not an official product.",
+      "icon": "cards",
+      "count": 12
+    },
+    {
+      "kind": "type",
+      "id": "cca70d1b-4793-4632-837a-02d973d2862b",
+      "version": 1,
+      "name": "Flesh and Blood cards",
+      "author": "Kabinett",
+      "owner": "Stiven-Gjekaj",
+      "path": "types/flesh-and-blood.json",
+      "sha256": "972a30620749d7f590100739b95f7eaa90630d61d1738a4104b178b0a00b9722",
+      "bytes": 3055,
+      "about": "Cards of Flesh and Blood. The edition and the foil are parts of the item. This is not an official product.",
+      "icon": "cards",
+      "count": 13
+    },
+    {
+      "kind": "type",
+      "id": "f2020177-784d-4da4-a9c0-e9af95c6470e",
+      "version": 1,
+      "name": "Lorcana cards",
+      "author": "Kabinett",
+      "owner": "Stiven-Gjekaj",
+      "path": "types/lorcana.json",
+      "sha256": "b002ddc7979afde71bd1d6c7c90376c3961b624ca795195fb7b6c9537f40c006",
+      "bytes": 2881,
+      "about": "Cards of the Lorcana trading card game. A foil card and a normal card are two items. This is not an official product.",
+      "icon": "cards",
+      "count": 13
+    },
+    {
+      "kind": "type",
+      "id": "53de7ea8-e24f-460e-b8e5-4218f8005576",
+      "version": 1,
+      "name": "Weiss Schwarz cards",
+      "author": "Kabinett",
+      "owner": "Stiven-Gjekaj",
+      "path": "types/weiss-schwarz.json",
+      "sha256": "ee86d72039215fbeb70e959cbb6b0c78f405e82df364c5f8698415f130a20d38",
+      "bytes": 2802,
+      "about": "Cards of Weiss Schwarz. A signed card or a foil parallel has its own rarity, and it is its own item. This is not an official product.",
+      "icon": "cards",
+      "count": 14
+    }
+  ]
+}
