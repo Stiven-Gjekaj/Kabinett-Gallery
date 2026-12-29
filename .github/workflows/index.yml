@@ -1,0 +1,45 @@
+name: Index
+
+on:
+  push:
+    branches: [main]
+    paths: ["types/**", "checklists/**", "scripts/**", ".github/workflows/index.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: read
+
+concurrency:
+  group: index
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: dart-lang/setup-dart@cee4e449d4fea02e63936d7de06aebedcd436e91 # v1.9.0
+        with:
+          sdk: 3.14.4
+      - run: ./scripts/validator.sh
+      - name: Write the index
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for try in 1 2 3; do
+            ./scripts/index.sh
+            git add index.json owners.json
+            git diff --cached --quiet && exit 0
+            git commit -qm "chore: write the index"
+            git push -q origin HEAD:main && exit 0
+            # A new merge came in at the same time.
+            git fetch -q origin main
+            git reset -q --hard origin/main
+          done
+          exit 1
