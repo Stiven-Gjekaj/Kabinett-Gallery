@@ -1,0 +1,164 @@
+{
+  "formatVersion": 1,
+  "id": "1f8464d1-a433-4407-9a0b-5ca40247ba7c",
+  "version": 1,
+  "name": "Digimon cards",
+  "author": "Kabinett",
+  "icon": "cards",
+  "about": "Cards of the Digimon Card Game. An alternate art has the number of the normal card, so the art is a part of the item. This is not an official product.",
+  "noun": {
+    "one": "card",
+    "many": "cards"
+  },
+  "thingFields": [
+    {
+      "key": "name",
+      "label": "Name",
+      "kind": "text",
+      "required": true
+    },
+    {
+      "key": "set_name",
+      "label": "Set",
+      "kind": "text"
+    },
+    {
+      "key": "number",
+      "label": "Number",
+      "kind": "text",
+      "help": "For example BT1-010"
+    },
+    {
+      "key": "art",
+      "label": "Art",
+      "kind": "choice",
+      "options": [
+        "Normal",
+        "Alternate art",
+        "Special rare art",
+        "Pre-release stamp",
+        "Winner stamp",
+        "Other"
+      ]
+    },
+    {
+      "key": "language",
+      "label": "Language",
+      "kind": "choice",
+      "options": [
+        "English",
+        "Japanese",
+        "Chinese",
+        "Korean",
+        "Other"
+      ]
+    },
+    {
+      "key": "rarity",
+      "label": "Rarity",
+      "kind": "choice",
+      "options": [
+        "C",
+        "U",
+        "R",
+        "SR",
+        "SEC",
+        "P",
+        "Other"
+      ]
+    },
+    {
+      "key": "colour",
+      "label": "Colour",
+      "kind": "multi_choice",
+      "options": [
+        "Red",
+        "Blue",
+        "Yellow",
+        "Green",
+        "Black",
+        "Purple",
+        "White"
+      ]
+    },
+    {
+      "key": "card_type",
+      "label": "Card type",
+      "kind": "choice",
+      "options": [
+        "Digimon",
+        "Digi-Egg",
+        "Tamer",
+        "Option",
+        "Other"
+      ]
+    },
+    {
+      "key": "level",
+      "label": "Level",
+      "kind": "number",
+      "min": 2,
+      "max": 7
+    },
+    {
+      "key": "dp",
+      "label": "DP",
+      "kind": "number",
+      "min": 0
+    }
+  ],
+  "copyFields": [
+    {
+      "key": "grader",
+      "label": "Graded by",
+      "kind": "choice",
+      "options": [
+        "PSA",
+        "BGS",
+        "CGC",
+        "SGC",
+        "TAG",
+        "ACE",
+        "Other"
+      ]
+    },
+    {
+      "key": "grade",
+      "label": "Grade",
+      "kind": "number",
+      "min": 0,
+      "max": 100
+    },
+    {
+      "key": "cert",
+      "label": "Certificate number",
+      "kind": "text"
+    }
+  ],
+  "conditions": [
+    "Mint",
+    "Near Mint",
+    "Excellent",
+    "Good",
+    "Lightly Played",
+    "Played",
+    "Heavily Played",
+    "Damaged"
+  ],
+  "card": {
+    "title": "name",
+    "subtitle": "set_name",
+    "badge": "number",
+    "shape": "card"
+  },
+  "carryOver": [
+    "set_name",
+    "language"
+  ],
+  "identity": [
+    "number",
+    "art",
+    "language"
+  ],
+  "lookup": null
+}
