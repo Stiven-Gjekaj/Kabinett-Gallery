@@ -1,0 +1,155 @@
+{
+  "formatVersion": 1,
+  "id": "53de7ea8-e24f-460e-b8e5-4218f8005576",
+  "version": 1,
+  "name": "Weiss Schwarz cards",
+  "author": "Kabinett",
+  "icon": "cards",
+  "about": "Cards of Weiss Schwarz. A signed card or a foil parallel has its own rarity, and it is its own item. This is not an official product.",
+  "noun": {
+    "one": "card",
+    "many": "cards"
+  },
+  "thingFields": [
+    {
+      "key": "name",
+      "label": "Name",
+      "kind": "text",
+      "required": true
+    },
+    {
+      "key": "series",
+      "label": "Series",
+      "kind": "text",
+      "help": "The anime or the game of the card"
+    },
+    {
+      "key": "set_name",
+      "label": "Set",
+      "kind": "text",
+      "help": "For example the booster or the trial deck"
+    },
+    {
+      "key": "number",
+      "label": "Number",
+      "kind": "text",
+      "help": "For example ABC/W01-001"
+    },
+    {
+      "key": "rarity",
+      "label": "Rarity",
+      "kind": "text",
+      "help": "For example RR, SR, SP, or SSP"
+    },
+    {
+      "key": "side",
+      "label": "Side",
+      "kind": "choice",
+      "options": [
+        "Weiss",
+        "Schwarz"
+      ]
+    },
+    {
+      "key": "language",
+      "label": "Language",
+      "kind": "choice",
+      "options": [
+        "Japanese",
+        "English",
+        "Other"
+      ]
+    },
+    {
+      "key": "colour",
+      "label": "Colour",
+      "kind": "choice",
+      "options": [
+        "Yellow",
+        "Green",
+        "Red",
+        "Blue",
+        "Purple",
+        "Other"
+      ]
+    },
+    {
+      "key": "card_type",
+      "label": "Card type",
+      "kind": "choice",
+      "options": [
+        "Character",
+        "Event",
+        "Climax"
+      ]
+    },
+    {
+      "key": "level",
+      "label": "Level",
+      "kind": "number",
+      "min": 0,
+      "max": 3
+    },
+    {
+      "key": "signed",
+      "label": "Printed signature",
+      "kind": "yes_no"
+    }
+  ],
+  "copyFields": [
+    {
+      "key": "grader",
+      "label": "Graded by",
+      "kind": "choice",
+      "options": [
+        "PSA",
+        "BGS",
+        "CGC",
+        "SGC",
+        "TAG",
+        "ACE",
+        "Other"
+      ]
+    },
+    {
+      "key": "grade",
+      "label": "Grade",
+      "kind": "number",
+      "min": 0,
+      "max": 100
+    },
+    {
+      "key": "cert",
+      "label": "Certificate number",
+      "kind": "text"
+    }
+  ],
+  "conditions": [
+    "Mint",
+    "Near Mint",
+    "Excellent",
+    "Good",
+    "Lightly Played",
+    "Played",
+    "Heavily Played",
+    "Damaged"
+  ],
+  "card": {
+    "title": "name",
+    "subtitle": "set_name",
+    "badge": "number",
+    "shape": "card"
+  },
+  "carryOver": [
+    "series",
+    "set_name",
+    "side",
+    "language"
+  ],
+  "identity": [
+    "number",
+    "rarity",
+    "language"
+  ],
+  "lookup": null
+}
