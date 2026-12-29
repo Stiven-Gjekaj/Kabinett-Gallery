@@ -1,0 +1,29 @@
+name: Check
+
+# The workflow and the scripts come from the main branch, not from the pull
+# request. The job has no secret, and it can only read.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  submission:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: dart-lang/setup-dart@cee4e449d4fea02e63936d7de06aebedcd436e91 # v1.9.0
+        with:
+          sdk: 3.14.4
+      - run: ./scripts/validator.sh
+      - name: Check the submission
+        env:
+          NUMBER: ${{ github.event.pull_request.number }}
+          AUTHOR_NUMBER: ${{ github.event.pull_request.user.id }}
+          AUTHOR_LOGIN: ${{ github.event.pull_request.user.login }}
+        run: ./scripts/check.sh "$NUMBER"
