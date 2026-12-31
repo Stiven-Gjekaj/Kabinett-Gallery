@@ -11,7 +11,7 @@
   <a href="#install-a-type"><b>Install a type</b></a> |
   <a href="#submit-your-own"><b>Submit your own</b></a> |
   <a href="#rules"><b>Rules</b></a> |
-  <a href="https://github.com/Stiven-Gjekaj/Kabinett"><b>The app</b></a>
+  <a href="https://github.com/ZeroWarnings/Kabinett"><b>The app</b></a>
 </p>
 
 </div>
@@ -20,7 +20,7 @@
 
 ## Overview
 
-[Kabinett](https://github.com/Stiven-Gjekaj/Kabinett) is a collection manager.
+[Kabinett](https://github.com/ZeroWarnings/Kabinett) is a collection manager.
 A **type** tells the app which facts an item has. A **checklist** is a list of
 the items in a set, so that a collector sees which ones are missing.
 
@@ -75,14 +75,14 @@ The validator is the code that the app uses to open a file. You can run it on
 your computer:
 
 ```bash
-git clone https://github.com/Stiven-Gjekaj/Kabinett.git
+git clone https://github.com/ZeroWarnings/Kabinett.git
 ```
 
 ```bash
 cd Kabinett/packages/core && dart run bin/kabinett_check.dart files my-type.json
 ```
 
-The [guide to the type format](https://github.com/Stiven-Gjekaj/Kabinett/blob/main/docs/type-format.md)
+The [guide to the type format](https://github.com/ZeroWarnings/Kabinett/blob/main/docs/type-format.md)
 describes each part of a file.
 
 ## License
