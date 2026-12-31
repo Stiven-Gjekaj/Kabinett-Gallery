@@ -7,7 +7,7 @@ commit=$(cat .kabinett-commit)
 [[ $commit =~ ^[0-9a-f]{40}$ ]]
 app=$RUNNER_TEMP/kabinett
 git init -q "$app"
-git -C "$app" fetch -q --depth 1 https://github.com/Stiven-Gjekaj/Kabinett.git "$commit"
+git -C "$app" fetch -q --depth 1 https://github.com/ZeroWarnings/Kabinett.git "$commit"
 git -C "$app" checkout -q FETCH_HEAD
 (cd "$app/packages/core" && dart pub get --enforce-lockfile)
 cat > "$RUNNER_TEMP/validator" <<RUN
